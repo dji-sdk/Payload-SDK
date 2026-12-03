@@ -167,7 +167,6 @@ add_link_options(-mcpu=cortex-m33 -mthumb -mthumb-interwork)
 add_link_options(-T ${LINKER_SCRIPT})
 
 add_executable(${PROJECT_NAME}.elf ${SOURCES} ${MODULE_SAMPLE_SRC} ${APP_SRC} ${LINKER_SCRIPT})
-add_dependencies(${PROJECT_NAME}.elf djisdk)
 
 set(DIS_FILE ${PROJECT_BINARY_DIR}/${PROJECT_NAME}.dis)
 set(HEX_FILE ${PROJECT_BINARY_DIR}/${PROJECT_NAME}.hex)
